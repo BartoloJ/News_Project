@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:48:06.601Z",
+  "generatedAt": "2026-11-29T01:06:52.100Z",
   "sources": [
     {
       "name": "BBC News",
@@ -54,11 +54,17 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T19:48:05.379Z"
+      "updatedAt": "2026-11-29T01:06:50.746Z"
     },
     {
       "name": "NPR",
       "items": [
+        {
+          "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+          "pubDate": "Sat, 28 Nov 2026 17:30:32 -0500",
+          "source": "NPR"
+        },
         {
           "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
           "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
@@ -100,126 +106,120 @@
           "link": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
           "pubDate": "Fri, 27 Nov 2026 06:59:02 -0500",
           "source": "NPR"
-        },
-        {
-          "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-          "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-          "pubDate": "Fri, 27 Nov 2026 06:49:50 -0500",
-          "source": "NPR"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T19:48:05.538Z"
+      "updatedAt": "2026-11-29T01:06:51.047Z"
     },
     {
       "name": "AP News",
       "items": [
         {
-          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110 - AP News",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzQwcm1zRUVmQVB2b3E5X1Q4RHZxbWRGY1ctOFQwZ1otcC11UUJHM2wyZVBhUGhlTTgxYmt1SFc0N0k1aGlnQmxwVUI4S0dXX3NpdzhXYVg2UTdQc3R2bGNrZFJMempoZ3FTZzFhamFPWGt6TDc4NG5BTElMS3JqSmM4OUVlcFBod09hZnIzcVBwdw?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 19:09:00 GMT",
+          "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkFPbkZCc05mNVh2U1QtckR0dUk3bzd3d1E5dDMxWXFUOEF3dExRclMxbm0tMEtJTXJaQTVWUmo4UlA4LXNvS1N6RkltT3Y3bkw5SV9SXzVRdTJqbTlWZVE3NUFwWENIVC1EcGdPamJkOWhCY3dRSWlKdWcyTF9ETmliMWpUTHllMWt5WlhSUEY0TlRHUnhJU2VZQTh4N1NxMTNHODRTMEtpMHNUcXU5SHdVbnlEWXN3?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 00:05:00 GMT",
           "source": "AP News"
         },
         {
-          "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd19UM1d3dHFXQ1ZyOGUzMFV1UlNHNDlRQTE2cWppTmFfd19UOTlFbWtxZkp6bXpTYTRDdXRXM1dEREhxZXhScER4bUh3MVF2a0xnY0J6QnM5WkpUSm5JaFl0b0s5QkE5OVBTV2dMMFdXU2U2cU1HSU5PeVhaM0QzMm1UZlV4NnpOa3k1RlFRckdmek02R0NDNTRBS0thY3hGUXZackthM2FKZTN4dDlWTjBhLWNaSHk2clkta253MWlUWjQ?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 18:51:00 GMT",
+          "title": "College Basketball News: Rankings, Scores, Stats & More - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55MXM5MlpRTTFlUTBkcGw2VnpuTERsQWdubVBLNDBiNmNveU5WVE1VU2hFbXhpZWpDSlh5Ujllb0tnazQwRnAzc3BQWHBhcXRDanRJ?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 23:58:10 GMT",
           "source": "AP News"
         },
         {
-          "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUG5tLUNaWWg1V09Vb2NTS3gtVTJhQWt3UVp5eWstZUthakxmX3ZlODNtTDM5WHhCYTZLaENJcks2bXFxSVhDek9mY2wxWUE1TF9feDJ3bGxzcGdsdGxsSzB2cTNyVTY1TVN1T0hqOWItaXJCZ3Z1Z29zTkRUNFVRTmxwUG1EWWE1SkNERXFUMDA2NFFUTFl0bUZn?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 18:40:00 GMT",
+          "title": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiclRXTGdGRmhNSVBZOEhVMjdaWTFWdXIwOFA4UTd6T0plQTJ0UmZlSUE2WEMwQmYzQ0NJam1KcWhVLVZXY1cwYWNKTU9GRjY4MXJacTlKX3BUdnlCYW1TdnVVX3pHcTQ?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 23:49:12 GMT",
           "source": "AP News"
         },
         {
           "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa - AP News",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0pMM1FXOUZzbnVIRGo0NXFFb1I0UjhYdFlpNmlqSlZ1Tk41bmVXS2NrY0V1bkRJOUVkdkhvelVZazZZLURCVmxBbThXUVNCMzdhRzYzRC04V0djTllKanltajRkVURTejZLV2pseE9HT0pVaktnTHhkNUlaRDRaWXBYeUdZa2lDdjRXMw?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 18:37:00 GMT",
+          "pubDate": "Sat, 28 Nov 2026 23:47:00 GMT",
           "source": "AP News"
         },
         {
-          "title": "Latest news - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 18:11:04 GMT",
+          "title": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHl1djVaZzBicnRRMjRlRWJFaERiMmxLbEU5THhvdnFoazU4VU1wWWlfY1lJMjM1ZThpaG9vR01qTVhEQ1RERENZTzRPeXRnbkQzQ28xNVFtSFFfQkxQQlBnN0d4ZnB2dmtydHVvcXRyeGFjTm1oUC1yWXV3UXM5RGo3bWNwWjJoTkFEZ3BHMUM4cF9ETDA5WEliZGNsN3k1TEE?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 23:43:00 GMT",
           "source": "AP News"
         },
         {
-          "title": "A 5 magnitude earthquake hits California, USGS says; no immediate reports of injuries - AP News",
+          "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals - AP News",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmQ4UmVJampWWTVTbVRZUXdmOWV3NTJjUmtEandlYjJHMmxUNjVHekdQTzNtR3ktdUZ1WHNtQWV6a1I5ZkkyT0didzczVlhhZHcydnc0V0xjdnRBRzVPMk1RQ0E1bzkyYUItSENJVl8wWlRkYXNWajlsbE1LRmJuTlQtRjhSZTNUemxBSHg0M3FuaDlqdV9ENzQ5Yw?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 22:32:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 21:56:03 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries - AP News",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjc5dkM1TjZwRVJCbzF6c2lQU1BjSTQwU1JhUDhSaUswdC1IRmd5QTRjS3pCblZoVGNPcHlYYVVaaHZlVEctRVZuZjhiSlB0Q2FPYXpfeDZCekJva2lEeUVYaWx0cC1SR0lPNHJCZzdxMUdkUkdLR0VrQ0ZJbU40cklGTnVRZ0RseFFqdzRTaHh4SGVienpjb1JSZ0VDdw?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 18:07:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Clashes erupt in Albania’s capital as protesters call for Prime Minister Edi Rama to resign - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEhWdmg3Qk02QTJudW5iazY2X21peHNBNG5rTWw5NjJtR29pQVNPVDJ1NVBmOGFkc0hxRmRvVUNVQlFKWWZqLUx3TkFPM1dXczk0b2xWSm9WMmtpQXdBaTFHNklRQVlNa1NacmRJWGF3dmxGTlhpUmdsT3RDdTFVaWJrWGtmdS1pTTZmQ0c1UUJQRkR0RWVVcTVmaw?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 17:54:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "NHL Scores, News & Stats | Latest NHL News - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95bFRBdmVKUk5rWWVXSkN6WVgzRzA2S3RDQ1o3eDYxWFBISC1MSXdadkNXMy1LdU5yTEYtbDZ4SQ?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 17:39:44 GMT",
+          "pubDate": "Sat, 28 Nov 2026 21:35:00 GMT",
           "source": "AP News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T19:48:05.969Z"
+      "updatedAt": "2026-11-29T01:06:51.529Z"
     },
     {
       "name": "Reuters",
       "items": [
         {
+          "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 22:43:55 GMT",
+          "source": "Reuters"
+        },
+        {
           "title": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 18:54:39 GMT",
+          "pubDate": "Sat, 28 Nov 2026 22:35:16 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Indian police disperse protest outside Meta offices with water cannon - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 18:49:20 GMT",
+          "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 20:53:58 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Live results: Spain 2026 General Election - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRTNwQ09tSkFSMll0UG5DZGkzV0pzT1N1WFU3XzN5S3lCdFNiS29RR3VPZmpENVNlM2dyaVBzYm83TUV6cGNVeENLZVRUVW9jWlNBV09XZC1neWRac3VTZmIwR3JBQzBXdXQtNU9mU3EyWk01cnd3?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 18:15:45 GMT",
+          "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 20:31:27 GMT",
           "source": "Reuters"
         },
         {
-          "title": "EU set to delay plug-in hybrid emissions rating update until 2030 - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWlVKTkJrRVR4S194MVVYeUFLNGs1WDIwTVlXVHRNTkYyTFVHcXY0VThlTnlMWkJWX2E1NzVYTVhMbEdIU055UlZoLThZOUgxSnZpVDU0T3BsSkp6YXh5ZHV2V3BFdUtXQ1U0MVZSOFdCaGZBUnVZZ3FyUDlkWmdpQlBwWEY1aGdwdFAzWkVfS21RYjFrT2RNSGFzM0xRN190d0FBQU5mSzhyQmIzTHVTWTlIb2l4NmUzeVk1V1A4MHNXVkp5QTA0?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 17:41:00 GMT",
+          "title": "After Iowa lead azide blast, nervous residents still want answers - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamZScEpwbGk0RzNhX0hlUzVESGw5WEZBSDNidlBSX2VBelBkcmVFX3pYVUJUTnhZdXZFa1U1eHNOZHhtMG85bE5TaktYM1ozYk9IZHp5aHFpUlc1RFVUT2JlX21pcWxYejk4RWdVRVMtUHAtTUtYQ2x3SUNtbFI2ZHB1Y3RDOFByU2dpSUZsNnU2V3hLSzVma1BtUW14TVduclVNbjhoM1lEV3U4X0dXM0pZMmhDWXYx?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 19:59:50 GMT",
           "source": "Reuters"
         },
         {
-          "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 17:02:37 GMT",
+          "title": "United thrashed 4-0 by Brentford as Pochettino's home debut turns sour - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWd2bEQ4NVlSZmFTYy1QWlJVQWJLU2liWGk5dEsxN0ZHbDc1NnF1MlFCMGlTMzNIVGhFNWZhd21uN2lNb3FlWGU1QXJtU2ZVSVVzMVhYWlJZTGdMOXYzY0ViVmpSc0ZvT3JBcS15U0tvSU5rcmpQYXh5QkNtOVZuNDZrTTRiOE1uV3RrU1NYMURwUGEzVk5FaW90VTJsODY0cFVBZWh0OW5uV2R0YncyQV9seFJlangt?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 19:58:53 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Turnout down sharply at largely peaceful marches across France - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHZ0cXB1X2pldzlTQS1zX3BkMkM0V1hheTcxSHd6dnhzOEdxMG9OQXlWREl5dXY5cjRGLWVqZUxzS0hZWkRRUFdOU0t0U3JGdmpFSy1sQWNhaVplcDhqZk5MYkhaTHlSSEI1NENYNVNDZm1rWVduR0dBcm1EcV9PMWNkSkZiZVFCYi1BcEFnSjJ1ZzZELWZXc085U2p0UjV6WWgw?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 17:01:43 GMT",
+          "title": "EPA water tests after Iowa blast show no lead contamination of drinking supplies - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUk5WSF91Y1FKT2dONlQxcUtLei1ZUFhBQzFJeFFnNWdpYnM1cVhhUUVJbzlHQm1LZ0JzUEdfVWp3WGlGRjF6djN0MFV6eWFWRVBUZ21TMmw4UUpDeGhvV0t6eFpHWUlSQjJNcFVSVVc3ZVFCQmdZT1RBUER6QmVVLWlPLVhpSVBFUWsyVllmWGFLelRNSm1EdS1fOVN5RjlDbkFsMU5pTkpWSWN4UW5PRlZlT2pRcm4tWE9MNUZjOV9uNDFhM2VwdlAweFNlQ0h1aVZF?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 19:49:32 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Student-led protest against government turns violent in Albania - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 16:48:01 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Trump-backed World Liberty crypto token falls around 50% overnight - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 16:46:13 GMT",
+          "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 19:34:42 GMT",
           "source": "Reuters"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T19:48:06.379Z"
+      "updatedAt": "2026-11-29T01:06:51.883Z"
     },
     {
       "name": "WSJ",
@@ -274,7 +274,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T19:48:06.601Z"
+      "updatedAt": "2026-11-29T01:06:52.100Z"
     }
   ]
 }
