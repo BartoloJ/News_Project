@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-11-29T18:07:35.866Z",
+  "generatedAt": "2026-11-30T00:38:09.945Z",
   "sources": [
     {
       "name": "BBC News",
       "items": [
+        {
+          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+          "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sun, 29 Nov 2026 21:25:49 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Harry Styles fan injured after falling from balcony at concert",
+          "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sun, 29 Nov 2026 21:00:57 GMT",
+          "source": "BBC News"
+        },
         {
           "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
           "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
@@ -39,26 +51,26 @@
           "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
           "pubDate": "Sun, 29 Nov 2026 05:44:25 GMT",
           "source": "BBC News"
-        },
-        {
-          "title": "Google halts 'illegal construction' of Belgian AI data centre",
-          "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sun, 29 Nov 2026 02:28:05 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-          "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sun, 29 Nov 2026 02:17:31 GMT",
-          "source": "BBC News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T18:07:34.717Z"
+      "updatedAt": "2026-11-30T00:38:08.815Z"
     },
     {
       "name": "NPR",
       "items": [
+        {
+          "title": "Voters in Spain cast ballots in hotly contested elections",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+          "pubDate": "Sun, 29 Nov 2026 17:23:49 -0500",
+          "source": "NPR"
+        },
+        {
+          "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+          "pubDate": "Sun, 29 Nov 2026 13:18:29 -0500",
+          "source": "NPR"
+        },
         {
           "title": "College Board says hackers likely used AI to access student accounts",
           "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
@@ -94,132 +106,120 @@
           "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
           "pubDate": "Sun, 29 Nov 2026 05:00:00 -0500",
           "source": "NPR"
-        },
-        {
-          "title": "Spaniards vote in contentious election that could see far-right gains",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-          "pubDate": "Sun, 29 Nov 2026 04:38:16 -0500",
-          "source": "NPR"
-        },
-        {
-          "title": "Beach Boys co-founder Mike Love dies",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
-          "pubDate": "Sun, 29 Nov 2026 01:29:30 -0500",
-          "source": "NPR"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T18:07:34.873Z"
+      "updatedAt": "2026-11-30T00:38:08.939Z"
     },
     {
       "name": "AP News",
       "items": [
         {
-          "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 16:51:00 GMT",
+          "title": "Associated Press News: Breaking News | Latest News Today - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 23:49:34 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "BYU and Indiana back in top 10 of AP Top 25; Alabama is No. 13 after loss to new No. 25 Auburn - AP News",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN2dESEhSYlZUNGhyejVSOEN0a1IyRVpjaFFHMkdkWjlfamlvcklXMVJxbVVJSG9mWFkxb29CQ2tZcWZjX3IwNUl2N1lUS0hRT3RZaUQtTHhyZVBoUXBIeURON3RaVFpraFU0NEt4ZlBHNXc5ZC1SbERudG1vUWFmZnNwQk8yRHN2SnExVTFTYw?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 23:11:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ1JSUEpOX21mQUdnWVE3dWlBZlhoTzB6N19JQUUwYzJDeEh3MTN1bVRhVGRVRGpwUmdETHpadkJXY3B0bWJhVG9OSF9jM2lwUjVhVEp0VDdmY3B5bjFBaFRaQTdFSEFndGdwbng0YlFSWXVYcElEbU4wMkR2cW1OdTV6V3Bfc2tGaUl2RUJ2TXBCdmx4OHdBZUhWdTVwWDltdW80MmlxOVEtQQ?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 22:58:00 GMT",
           "source": "AP News"
         },
         {
           "title": "Iran’s currency hits another record low, and other Mideast news - AP News",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFRXVHNIQ1pIMlJzak1ld3Y1QmR6TTZsR0RBN0RFeC1pZ3gwQUVxYmV4eU5Ham9XNGREb1pvZXl3bEd3NzE4N29GLU9HaXFZQm04dzhZVWx2ZEkxVU9lSG52dkxZMEhFeXhNdzd0QkxZemNiZFdlcTlMSGtHQ0ZfTGlsTFRuaXFrd3FqNzRKRUVHWTBqMWphTUdIT19nTG8?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 16:28:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas - AP News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGtZRDdwMV8yUTlydk56QmU3cDYzcFZwSU1kV255S1JyR0g2bXdfT2FjNmRuai1odU1BLU4tMkcwRW9sbzRZZzNyV0hqREhMczVyMTdrajROM3BXOFFJMWpwR1hSMlpVREE2WGcwTGVacmc2V1VxUl9fcWRHbXFSSjBRNTMzZjMxR1RkbktqOGxoTGNPTWpSTjhfUVo1QQ?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 16:24:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Kenya conservancy chief executive arrested over elephant tusks and lion skin - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVUxEdVBwaFdIQXdiTWswWVBEQlJoR2MxMFc3NWh0OUpKZ3VzY0wxNEVpa1lLWHFMYjUwb0NPN0hleWFkbG42OTFGdVNFbVlxN2p1RklqVmFjMDBlY0NOOHNkSnF0YXdveEVOOWVrc0tmN0s2c29INVF2MGpleVp5a2R5aDhHaF9rUksxRS1Kb203aUd1bHZ3cQ?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 16:21:00 GMT",
+          "pubDate": "Sun, 29 Nov 2026 22:25:00 GMT",
           "source": "AP News"
         },
         {
           "title": "Soccer - AP News",
           "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBfZHpFVUZWQUc5bHNGTFMxVF9QSkh2RUlzRVRMMEFSR3diQjdYWjIzMUllOHRFWGJ6SmVNZzNCaWFPUFk?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 16:07:07 GMT",
+          "pubDate": "Sun, 29 Nov 2026 22:23:41 GMT",
           "source": "AP News"
         },
         {
           "title": "Latest news - AP News",
           "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 15:15:08 GMT",
+          "pubDate": "Sun, 29 Nov 2026 22:12:55 GMT",
           "source": "AP News"
         },
         {
-          "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 15:01:04 GMT",
+          "title": "West Virginia coach Rich Rodriguez fires entire defensive staff after season-long struggles - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUTU2b1N6QkFnQlp4Uk85RW12bkh5UHEwR1FyNXQySzd2TGJQV1dwZmZsQkR5bkdjN29tREpHWTBNQVpjcmlVclpZZzhxMlFfeG5SdEgwVVY3SlBaX0pPZXdtSzhkQ3VtLVJCaFg1eHVneTdCOXNjNmtnODkyLW52ZHZTQ0t6aE1BM3IySzZKcEZkVFZxV1NUXzNTOHhmdw?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 21:38:00 GMT",
           "source": "AP News"
         },
         {
           "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
           "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 14:31:13 GMT",
+          "pubDate": "Sun, 29 Nov 2026 21:28:57 GMT",
           "source": "AP News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T18:07:35.312Z"
+      "updatedAt": "2026-11-30T00:38:09.399Z"
     },
     {
       "name": "Reuters",
       "items": [
         {
-          "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 17:26:56 GMT",
+          "title": "Israel approves limited International Stabilization Force mission to enter Gaza - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2dHc0E4MEpMM0thcDdIVGNuRmZ5aU9VaW1zTzVheWhpaGhnUHdxS2U0QWtTYm0xT1RQLWFVZlVwOW5rMkRld05EeW9teFN4dXJ4VEM2ZkVyS3NOaldwTE83NjVENzYtY1dmMk1uQW5NRFVqWFNaelNoeWRrM20wX21rU3BpWWdmRWNNTTZxY1ZUTkJTZktSWk1JWWl1eUUyczJGa1pzZm1wZnhEb1FLQi15dUZZczROMWg1a25FRWpQR2ppUHljeVdR?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 23:47:14 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 15:57:27 GMT",
+          "title": "Russia says it struck a Philip Morris tobacco factory in Kharkiv - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3lLaDdlTVVPT3lBZTRudkdVUElpUzBqZkhhVEsyajVxMUF0ZVFHTHlyQWp1YkRMUU15SmVSR2luWVNCQkFOVlQtc0xnVkN1bkI0YUpKU3JrZEhjaWlta3pncGNEZGh2YjZTeTNmSGt0ZmtzQTAwSWpxT0kwN1hqLTYyUVRaZmdRMi02Tk12SVpETW4zWVktOUh6cDZLaWFlN1Fz?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 22:26:20 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Eurostar services hit by widespread cancellations after incident on Lille-Brussels line - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEt4LUZGeU54LXVsWnJjRGp0dmxsb29fdmdTbEpVVWNfSUllX1hHX01IZWJuZlFDUE8tR1A3NFlZNnpMb1lxc3pYcmYzUHhGbzRPSEdSNlg5Q0VyY1JFdXFRZ19zbVgtTmVfVkZPU3g0ZV9aMm1mdjhZMzk2eXFPWVByMERtU2YxVzNFc18tdWRXTnVLRmt2SXFLem16NnNQSzdSMWZ1d09XdFZnZUYyZmZxY01McTFvb0RmMDZB?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 15:37:43 GMT",
+          "title": "Italy close in on fourth consecutive Davis Cup title as Musetti wins opener - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjA2YmZ1WW1WOWc3RWxKb3k0ZEZteGNfOVlTRmdCdmN4R0gzdm04SWtiRGp1N25QVXE0NTlkTW04Y1cyZEZMWjFXc2NmUkhTUGxUaXhvZC1hb3ZMcUZ1Q05Qc0hDMHdjNnFJOXhtM1FXaFZOdWNRLTVXU0JGT1RrbUZOWVFiRnRoVWhWeGVyTThfR1dVdXR4RGVSM0lYTWZkYjRHZFlOalpDMXBpb3AwNjJQQldHTG8?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 22:21:43 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Emerging markets will overtake developed economies by 2034, report says - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 15:04:12 GMT",
+          "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU5fM1QtNjJheGFlakk3SkhaRTVmSldNcGJsNWRvSWtkcWgwUEVpbWtFQ0FlNGRvRXRZSDN0cVh6SHl4RkVZQTVqTXJCVUlmUkN0NkJCcE5RMDJYb0lPZ1VIN2lQTmU4Ujc0d1lMTzBwME9FdC1hSTc1Z1B4RmRTSUVrVllub3dNUUVRQmJGa2xTeVRpRld4TnBoNVhFTmNSSlg1Sy0yTnRJTkppeHBRRw?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 22:05:43 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Ebola deaths in Congo exceed 6,000, government data show - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW9LWmRkbXU0N0xYX1JuWkVYVjhpTkliblIwSmZYa0pLWEU3S2w0ektOQlFqVW03bWgyTkxZV1JVeVFLQWhHZ0xTakt0aHRUV1VPY0FhNzFIMm1JLW1hVDhfUTlEOVdwMFIycUpLdEhPLVhoRTBIUEJROXFjWFNjY3pDYlFBbVNiVnV6OERzMTJadjlwR09Vd29pN0lwNWQ3dmF6eWdVcHR4LUxvM0Y1QkhCRHllMnFWSmRHbXZBR2UzQQ?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 12:25:57 GMT",
+          "title": "Italy beat Spain to win Davis Cup for fourth successive year - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjlCTkxDRnMtVlNjRURlNkgzN2NmUU1oUDBKb2t6RkczTDZIbWxjZWhONHhQaGhqYWs2c0xpbkRFbWNvVDZzVXZnQkNxUnVIOElSWHN0MDhrZFBPNC1iVFJvdjBUSEpJN2xhbWI3TUdSSlRILWhtUzREcE1LaDZlR0paLW5leUdldHZENGZwSGt4ZkM4U29tazg2RjNZV18xTV96NWlB?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 22:03:44 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Spain's PM Sanchez concedes defeat in election, EFE reports - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVlKampCb0wxclQ1VkZNX0pQNHJpbmVmc0NoaXNNUFNVYVIyajIzS05BSENZVUFHTkNNWi1ZWXlTYnU4c0lEa1kteGtxcEhhRC11RnhpbXNROTltYi1RemFIcGItTUxUUEY1OTZIQjNKbUpCX3RvdFpScF9GWjdqem9CWnpFaC1nUVVzVlEwcWlSNU92REhxRTFBbWlGSEtqSjRfSWp3?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 21:59:43 GMT",
           "source": "Reuters"
         },
         {
           "title": "Iran's supreme leader orders intelligence ministry overhaul - Reuters",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 12:22:31 GMT",
+          "pubDate": "Sun, 29 Nov 2026 21:56:14 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Swiss voters likely to accept looser rules on arms exports - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 12:06:09 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0NwbTFZQ2U2cGc0YlhTWTBDQU9QeERiMDFyRWd3eW9PSTF5Rmc2Z0tNcFF6cjJaYm9ONWJPdHlZYUJ2MEh2WnE2azJibHhfWmF0SDcwdkNJcURJWUs4YXNmZXA3aGdGQTcyOUgtQWNqZkw1Uy1RY1k2Und0Z0NHd25CV05nVXluMzZmRXZTWmFNcHVTZmFrbzFXVldIS1M3dExwcEo1UFhpZWJyWnVzUk9uU0V0eHJ0UGs0?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 12:01:44 GMT",
+          "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 21:47:27 GMT",
           "source": "Reuters"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T18:07:35.658Z"
+      "updatedAt": "2026-11-30T00:38:09.747Z"
     },
     {
       "name": "WSJ",
@@ -274,7 +274,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T18:07:35.866Z"
+      "updatedAt": "2026-11-30T00:38:09.945Z"
     }
   ]
 }
