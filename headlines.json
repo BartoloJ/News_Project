@@ -1,64 +1,76 @@
 {
-  "generatedAt": "2026-12-05T00:03:46.989Z",
+  "generatedAt": "2026-12-05T08:16:36.390Z",
   "sources": [
     {
       "name": "BBC News",
       "items": [
         {
+          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 05 Dec 2026 06:57:02 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Meet the face behind a viral AI chatbot",
+          "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 05 Dec 2026 06:56:25 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Highway tunnel fire in China kills 26, state media reports",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 05 Dec 2026 06:05:38 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+          "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 05 Dec 2026 05:25:10 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 05 Dec 2026 03:57:42 GMT",
+          "source": "BBC News"
+        },
+        {
           "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
           "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 04 Dec 2026 22:26:29 GMT",
+          "pubDate": "Sat, 05 Dec 2026 03:48:08 GMT",
           "source": "BBC News"
         },
         {
-          "title": "Trump posthumously pardons jazz legend Billie Holiday",
-          "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 04 Dec 2026 21:55:57 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 04 Dec 2026 21:32:30 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 04 Dec 2026 21:14:42 GMT",
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 05 Dec 2026 03:44:06 GMT",
           "source": "BBC News"
         },
         {
           "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
           "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 04 Dec 2026 21:13:36 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-          "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 04 Dec 2026 21:00:52 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-          "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 04 Dec 2026 20:54:46 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-          "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 04 Dec 2026 20:03:12 GMT",
+          "pubDate": "Sat, 05 Dec 2026 02:34:15 GMT",
           "source": "BBC News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T00:03:45.688Z"
+      "updatedAt": "2026-12-05T08:16:35.372Z"
     },
     {
       "name": "NPR",
       "items": [
+        {
+          "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+          "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+          "pubDate": "Sat, 05 Dec 2026 00:33:26 -0500",
+          "source": "NPR"
+        },
+        {
+          "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+          "pubDate": "Fri, 04 Dec 2026 22:49:54 -0500",
+          "source": "NPR"
+        },
         {
           "title": "Federal court allows Kennedy Center's main building to close for renovations",
           "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
@@ -94,132 +106,120 @@
           "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
           "pubDate": "Fri, 04 Dec 2026 11:21:45 -0500",
           "source": "NPR"
-        },
-        {
-          "title": "Remembering Oscar-winning actor Michael Caine",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
-          "pubDate": "Fri, 04 Dec 2026 10:33:28 -0500",
-          "source": "NPR"
-        },
-        {
-          "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
-          "pubDate": "Fri, 04 Dec 2026 09:25:02 -0500",
-          "source": "NPR"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T00:03:45.769Z"
+      "updatedAt": "2026-12-05T08:16:35.404Z"
     },
     {
       "name": "AP News",
       "items": [
         {
-          "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 23:36:00 GMT",
+          "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary - AP News",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXJ2blZWamxoZVA0Qy14VF9ERTB2Q3l1ekdzRG5LZlpPUldrTGtRYXNQRWpEbUNBRkJOMHJScmt0SzFCMlJiVzZxdWtHZ3RtekpjT0R0Nk53TEpoajdzUmJPeXVua00tRzVtaHoyWVBjaFhYM3RMWW5wQ0JfLVFoOVFwYV8xSDZVR1ZpdVNSbFVwdGk4eTlkUlNGSQ?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 06:03:00 GMT",
           "source": "AP News"
         },
         {
-          "title": "Ohio county's recount of legislative race marred by exclusion of results from 2,500 ballots drags on - AP News",
+          "title": "Warren Buffett was buried in a small ceremony, his son tells the AP - AP News",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTVzT3JNQ2xsTExiOTJRSjQzcTFWZ09nXzlvN0pKb192enFrcUtpUThqSTAySmpKWEhiNHpVOWNJbUpaamlRNnlmUGlXVTJOTTU4Q0FrTHV6YVZyWVpPaW5PWmMxb1IwUTFyclFWellfU2NnekVHbVlfTmJIVlExZ1h5ZEpjNFB5OURncmk3TVo?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 05:56:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Trump renames California national forest after John Wayne days after airport removal - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2c0RlZxaDRWS0F1ME1RZ1p5aVhDYmlyOFhSdjVvcWQ1RGg1OV9URkxENmFBcE9fdTl6R0F4TWxKUl9WZ1BZQW5IVUZmUzJxZXI0T0ZvM0dmbXZWNExRQS1NU0tJUUVzVU1ybmdDbUNSQzlmaWVnSFdMSzduWWJuNmdYOW55VXMzZmY4Qjc2Z3lDVHNPR2E4bGhJUFQ3VzlBWUVhWnRn?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 04:29:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "As winter arrives, flooding in Gaza increases health risks for families living in tents - AP News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOVgyb3NEZlRUaC1fbVpYMTFxd2pYQXJicFJIWms1cjNTNWtPMThaaENIWVM4QjlrYk5QbFF6RlpCdW40aUhQNHpBQkVUNVVraEZzVS1YVGxNRXZrbnMwY0xrM2pYdjBWNHhGOFBmakdKRS1sYml3OGMxQm5SanlHWGFCMlBUR01laEVubmpqYnEzWFUtUDRsbw?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 04:02:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot - AP News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 03:45:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Election board in Ohio county with missing votes certifies updated results in state legislative race - AP News",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFdfajJkOWxCSEVlOWN0M1Y5V1dtTURvSHlQYXY0dFUzeTZnS0lxNFB2eGdhaXZoZ3lYb0tBdlhHMjVScGpuZFJPTnduQmZNbVd2NlBUNGRTNUc0UTkwWWVNUW5FbWM1dktoQ3hQU1hxczhOcUFBb25GNmliZnZOVzZzZExnMUhLV19GWm55Mlp2YzNFV1AzVDcwUkNYMTRnRzdmaElXMno?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 22:59:00 GMT",
+          "pubDate": "Sat, 05 Dec 2026 03:33:00 GMT",
           "source": "AP News"
         },
         {
-          "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFJfU2JkaDFtV1VCdnFSNjdKTDYya2VhNzRWN1VWYUdoNGpZYVJ2Vmcwc08wNDFrQWl5MFdPQlQ0b0NKNHNLdjQ2ZTRHdGIzbkp1a0Mycl9OT1dvdElOTVUtWV9WYlF6RVU1dkJ4d09IaU4zNnpXUnp4WVF3T09VSW5oSEZuN3d2Y19UdXphUml4dVpqMXBxdmVyMFN4T1NjWXJwY2k5UGtPZjRqbTdxRGdQckpMMkdY?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 22:41:00 GMT",
+          "title": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines - AP News",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk5MMmlrLWhwbGQ0NUQ1RVlvQUhLVGZnTG1GQVJuSGlQNFRIbkVtSXNZa09aa0daUmpoZzRycXhqd29GalR5NTFLOFEwTHRLT042X2I4MkVOSUhjR25tSkpMME1DWmc2dGpMYmh3MUQzOTcxdUVBMFVMbHFyTzNVcFJZN0gyd1AtVWVGVWNCaTN3U2JPclcxbkFlM29lTkE?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 03:18:00 GMT",
           "source": "AP News"
         },
         {
-          "title": "Flu is surging across the US, fueled by shopping and holiday gatherings - AP News",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xeWdlR2c0Vm9mRENPQzZURC1uQWFVcm43QWdQYWJvVnZZNWxodjZPcUIzOVhVc0lEd21Db0JDNE5EVWtfMktfVHk0eHFQSXVUeXhiallSbS1jb0dsS3VwNkFPTWtkZEN4Mk54QTg3dGxSZnZKbXE2Z0ZRMG9KdlU?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 22:00:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Top Rubio aide becomes the latest senior official to leave US State Department - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJJMmpYT01OSEhhZE9zWllnSU1jSUZtbWRtb1EwRFhTLXpfS3NDS3Njb09RR2dUTk80QTVaNURrZTVFcjFYQzdxblZGVU5aQzhjTHJxb1l0UlkxU1ZTeHdzb0J5dEZFSHBfMFItWlQtMTJ3Wkd4aGdQc1AxQkM3MEF2TV90Mjh1ODBPMTlwWlJ6THlRTWpLYg?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 21:58:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "AP coverage of executions balances graphic subject matter with the public’s right to know - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMC1peXJVRTljeW1mNXBxVkR6RzVJcHZfNG00RDVjam1lSEcyVjRWa2hoQXk2UTIxVTRlcC1JZ0JwWmpNTGtRQl9uODJrOUQ3dEx0SWYxa244MWVCS2lUQXd1VjdScjNQemR6aHV5X3R0T1VrVk5QS0lDZVBadVAxWVdzTjktZjYwTDhxR2xjTVpYVS1YM0NnNWFvNmNMdE9iX0VNV0JYaw?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 21:57:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Plane drops leaflets over Havana calling for free elections; Cuba's president condemns move - AP News",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNnU4eHhQdDFnSURqMWpQUWc2cjdGZjRhVjFkZlZSOE5fWFJNV3I2ZlJhb0F1QkpnVndJSUtOWDRkWlAxSHpUZXctbDdkUTBOaXFRZ3Q4Z0tDZTFqRFdGUTlSSjdKN2NFZHA2UU02RW1sRjRUdUZuMXF0WUthUm1OcUN0NFB3VG9CemFmRVIzdjZUSHRkb0E0?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 21:35:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Minnesota U.S. House Election Live Results 2026 - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zNEtiRTVCWmNDaGhtSmNkMGtEMXhVbnN2MDJ1ZzF5N2FhRWtLZXBzdFVDOXFzMUJSTXRjWVVucDlfVFpBQ3lseVo5NjY2T3VFdWtqZFZWdEF1YnpwNml2ZjZrS1QzUGhTQmlfcjFRS0djeWh3LUJLM0ZR?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 21:19:44 GMT",
+          "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center - AP News",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHUyRy1LUUJ1bENyd2hfYi1RSFFFeUhfRFNneVNGRGZZRmNCVmRvRHdzbVo2RkFZa1ZzNzNQNnJoT0J0UEswX0hWWTI2QmloWTBZZ1JMR3cyXzl6aDh2MEN2QVZfNS1wcG0yRTVlOEtneTRfT3k5YU9lelFpS1NpSV9mdVdaTGVsa3ZrN1QwVEc?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 03:06:00 GMT",
           "source": "AP News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T00:03:46.270Z"
+      "updatedAt": "2026-12-05T08:16:35.894Z"
     },
     {
       "name": "Reuters",
       "items": [
         {
-          "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 23:30:01 GMT",
+          "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 07:01:13 GMT",
           "source": "Reuters"
         },
         {
-          "title": "SK Hynix drops plans for $45 billion chip factory in New York - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 23:18:50 GMT",
+          "title": "TSMC says it has not increased investment in Arizona factory - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 06:35:13 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Nvidia delays quarterly filing as board probes CEO Huang, export-control practices - Reuters",
+          "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 06:07:22 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 06:00:09 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Trump appoints Michael Waltz as White House press secretary - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 05:20:48 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "ICE agent shoots man in Texas, leaving him hospitalized - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmw1aG43NmNlSmsza0NWa1ZlMFBzcjhoTGx2ci1VQ25SNG1HY1lUTU5CY2xFYTN0aXBVdVgyeWx2S2tlN3QwRTRab3J3OHpzaDBaZ3duWDhRTjBqWDZfUjhBMDZEUmR2RUtlektJakxVQmd5YW5wU24xYjlUbGlnd19HU2ZQQjRmeF80UVhYT1J5YWhKV01aMldvMjY?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 04:07:12 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts - Reuters",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 23:13:23 GMT",
+          "pubDate": "Sat, 05 Dec 2026 03:05:29 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 22:55:51 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 22:52:16 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 22:49:55 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Nvidia's Huang to appear before US House intelligence panel on December 10 - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzVFMmp3QTJtanFhWTA1V0hyam9weGVwQUdfNGVpV0Nhc0dZOEo4OEt6UEpReGtFYi15LTNHeV9JVDcwR1VZR2dyTGNhSkFqM3NBZXE1LVZfcWFRTmlRRjFBRTNQUG9BeGRLelNKMVFrVDVmQVp2UWRmUDdTcDBtREdZN1J0cXFQMlNpUkV1TF8tQ012TEd2S1RObXpEME0wMHQ5OGhEdnhPcEZWM2NtajVpODY?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 22:45:58 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 22:42:19 GMT",
+          "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 02:38:00 GMT",
           "source": "Reuters"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T00:03:46.794Z"
+      "updatedAt": "2026-12-05T08:16:36.305Z"
     },
     {
       "name": "WSJ",
@@ -274,7 +274,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T00:03:46.989Z"
+      "updatedAt": "2026-12-05T08:16:36.390Z"
     }
   ]
 }
