@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:24:50.337Z",
+  "generatedAt": "2026-12-06T04:12:52.937Z",
   "sources": [
     {
       "name": "BBC News",
@@ -7,7 +7,7 @@
         {
           "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
           "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 23:09:51 GMT",
+          "pubDate": "Sun, 06 Dec 2026 03:21:21 GMT",
           "source": "BBC News"
         },
         {
@@ -23,7 +23,7 @@
           "source": "BBC News"
         },
         {
-          "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
           "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
           "pubDate": "Sat, 05 Dec 2026 20:46:13 GMT",
           "source": "BBC News"
@@ -54,11 +54,17 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:24:49.036Z"
+      "updatedAt": "2026-12-06T04:12:51.649Z"
     },
     {
       "name": "NPR",
       "items": [
+        {
+          "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+          "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+          "pubDate": "Sat, 05 Dec 2026 19:28:49 -0500",
+          "source": "NPR"
+        },
         {
           "title": "Young Nigerians going off campus and getting online as social media industry booms",
           "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
@@ -100,126 +106,120 @@
           "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
           "pubDate": "Sat, 05 Dec 2026 07:00:00 -0500",
           "source": "NPR"
-        },
-        {
-          "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-          "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-          "pubDate": "Sat, 05 Dec 2026 05:43:08 -0500",
-          "source": "NPR"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:24:49.333Z"
+      "updatedAt": "2026-12-06T04:12:51.715Z"
     },
     {
       "name": "AP News",
       "items": [
         {
-          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 23:13:00 GMT",
+          "title": "Arch Manning hit hard by Georgia in SEC title game loss. ‘He battled,’ Sarkisian says - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDJQWnA3RHEwRnVUWDlDVDJnTlFTWnlzUTVKcG1Hd3IwX0kxSlpwQmJzUDVneVNwSE8wNHdBN2ZfbnZidVZpS3g1MnhMYVB2QzFqVmp3eWlyZVdGNU1yUDZQak9YVzJUMTRKU1hjNTJjaHRJbHdGX1VaNVMtdjNTVUYyQ1pDTGRUdExOTTY3WHVrWlZCSkpfZDVlaU9zNFZkVlF0X3JR?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 03:02:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26 - AP News",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWp1X3dZR2otQ0xNcXJMQnRIeUtKMFg1bEVRZElPOVhzR3poclF3c21YNWI3VWRUNU16OW4ybVlCeWJCNzU0di1pSlFDa25Wa1A5UW5fY2RBV19zZGh0UG81dWRCWmZDMmxQSE5GcS1GNHAyOUV4azlRR2I4ekoxbU13N1c0UHF0MFN3Ug?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 02:19:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Georgia joins Wake Forest and Utah as CFP auto qualifiers; Texas awaits word on bye or home game - AP News",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYUlISXkwekN0OTNpWXY1ZGtKa3YwOHJERTNVYzV0YkZIS0pmNzlBamhFeTRIUEl3WGE4THNCTm1UYmw1Qk03aTMxTy1jOVpQVjZJeUFiM3dYQkM1SkxWWXpSa3RIX0t1NzNLX3VWenRia09Gb1EzMXRFbmExYVlrdjhXZVFQVjA?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 01:37:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "No. 1 Georgia beats No. 5 Texas 34-17 to close out SEC title game era with 3rd straight championship - AP News",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZjZneUFTWllBNkQ5RlJyZE9tWHBEUk5UVHpTV3JqaUZsN2NRNTMxQmVqbjNocGloM25kSTZQaDNFV0I5WE9xcHMtRGYxbTRiLVJuN1RBYWJfeUs5THQ3UjZ3MThreHBIeWdiWVZwcUFZM0F4aF81Y05qREtmMzlBTG5rck5WdkZZbjZkUmkxWG5nR0hPTGY3aFpGYzQ?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 01:24:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Hail and tornadoes could hit Texas, and heavy snow is expected in Colorado as storms march east - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSl80OEprRXFSRjI4X04wZV9tLS1kaW1VR3JoN2FwYWNYWXE2RTNTTDVPWXk1b284dUdiOXpCc3pCYVNuRUZtdklnZlFkalJxTXdmMVU5Y0RSV2Q4TjdGeUYxNEhKUElKU1hQaW5vc3BBcmlMbHIxM0oxbEZBbXVFV2c1WU5KZTctRmk1Y2ZUbkl1djNneXplRUR3bExERVA3cXV6OA?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 00:43:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - AP News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 23:52:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages - AP News",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 23:48:00 GMT",
           "source": "AP News"
         },
         {
           "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says - AP News",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUx0ZUtMZnQ1Q1ZlZkE1ZGZnckJwSXVaMUtra3Voclc3RUs0d0xtbTI5S2J6RkdKWHJDMVpDdDBWUVhvMjFSZjRjUUdJbmMyLXFubTVUdW0xbEZzaUJVdE5jLU5hdy01Y0QwVUk2SVQ2enZFODJCQ2tiakNFci1MUE00Z2dlTDJrdmpvOQ?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 22:39:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 20:16:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Pakistan says all attackers are dead in mining camp attack in which 8 hostages died - AP News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 20:14:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ0FrRFFxOWlieE9sSFA2VTZxQUk1OGlRR1ZmeU5OQUM4SENNNHRHS3dGc1F3Y1pmUk9YX05hMmoyTkNwWlBYa1VTdEdYMlgxY0dmQVdsdmZ3VkVsOUZaaFM2aEJ0bXNiRGJId2RTTjNiRFJFQ3hWNUpGaFU5bXl5NVNNNERQd0dMQVp3Z1g2MG9qZTlBaXplWEZBTUo5b0VQR3NUTjRPdTUzNm1OYVdmTXJ6OA?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 20:05:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 19:22:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Beloved Fiona the hippo remembered at memorial for the joy she brought to millions - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXFvQUtvVDdYcFVaUE1aRTBGWk01TWNQU0JpWFBHNUZzNmx6ZXJiQnRkWENST1dYQllLM3V3Q1ZldDNRd2dtNk02eU50MjZRdXQzeUtnbTRTSXhrTnpPRlNYUVJEdFp6NGJLYkpLcFR3U2RZR3hfT1B3Yk9MUi02UXJsNTc3alhGV3Jjd1d4b0R5RUNjRFRnT2FUbGNVbDk2QlRF?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 19:19:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Daily life around the world, in photos - AP News",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbTMybTM1blAxWVZkanpqVTJoTllTbnJTcklxZVdzWTN1dW1aQWl6aDAwS1Q0d0lGMnNMOE5mUWYtVG4xMTFRUEZ0cE1hZVpPYlI0NFdXekh5TGp3Y3UtU1p6MklTNnFUbDF0aVNqWUJTUWxqLTFUa3NWZ2ZmTmRXSTNFUDNiWTlMb0lSdnRLUEFab1BRSWZDUzhqYTY?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 19:04:00 GMT",
+          "pubDate": "Sat, 05 Dec 2026 23:42:00 GMT",
           "source": "AP News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:24:49.808Z"
+      "updatedAt": "2026-12-06T04:12:52.222Z"
     },
     {
       "name": "Reuters",
       "items": [
         {
+          "title": "China fires water cannon at Philippine vessel in South China Sea - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 03:22:53 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Surfer killed in shark attack in Australia's New South Wales - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGUzX201SEtHcE11NWFKclRWZGthQUpLYjlNN0NNYVl4SkFjQkJMWV9nbXZxdmNpa3V0VVRPRURJWFA5MU5aRzJtMjhUM3BjZ3k3dGxnYmhLLTR5NENZUHVfdnBWVkoxS3M2U3ZWbXRwdmV1cnpWNnBTZUpReklwXzNmWjE1QnlsSTlKLXBMRjEySGk4NjlNa045SW5DWFRNVHlVaEMzWE1FQW83?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 02:16:05 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 02:08:10 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Man Utd end winless run after protest delays kickoff, Man City and Liverpool slip up - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0NWOGp4RXIxSnVnQ2N5UU91a0EwTDlVejZ5UWJHeXJVS1RzeVpqcUxCbnJ0dnp3UVJ5U0ZWYUFMTFYzQVo1bHBJVGVIYWw2c0FubFVCS3FZX2g0UVFkOXR4VUlibGZhWWtZYUttN1NtaTlhSkdmbGVtTUN2WC1GWWtHSk1Ua0ctd0x2UFU1QlNrQkJqaFU5NDI0Z3ZWQlJJQ3p6V1NDYw?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 02:07:47 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "As crisis bites, Cuba’s endangered sea turtles fend for themselves - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUDhOQlQ0TDl0UVR1ajZVc1lMR1p0Wk16VUZKXzZYVXVIUE1DdXZtN2lmVjJKcm9EaHdNNXJEN1JYMm1VbVJaQmpEbERxZjNQLVNPaUhzTmNQcWlUM3FtMVdlSE5PUjRoX3Q5Sm5jSzBDTElhQUotQ2J2SFZKVWxhZ1RHVWYwUkEwVFV6dWdlSFNpUGFvbl9MOGJDU1dfcUI5dDlWWDVUcVFxbnZRSzdXVzk5TGk?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 01:49:58 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 01:32:05 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 01:22:17 GMT",
+          "source": "Reuters"
+        },
+        {
           "title": "Convoy of Venezuelan opposition leader Machado targeted with stones, bottles - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdXFxLUNvcG5SNnFIM1dwekRNVDVKajc0OExkamQwdk9PR1hSZFRvMG41T2tULTVDbUdGb2tHd090LURUc1pJNm5ReGNyc1ZSdVJXLTNfcTFsSlFpM3FtcHdtdngwaHBDbGd5c1BTODlyVVNqdTdyWnpFSjBUcXRlaWVnb0dtc1BiVkY5REtOaDE0NzA5ZWlERmotN1BXZGI4YW0yRlJLczNDSmVDWjhPMlNHSmtoZ3RxNFBwTGdxdWRBbmpoMGlMcFp5dw?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 21:42:29 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 21:18:05 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Ghanaian woman's ordeal shows stakes of US Supreme Court deportation clash - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVThxMndkRTVrZFczWXNDU1l5VjlFQVZyNUJrODZ6Tk9nczNLVGJmNThLY1kzSlZMQkFEcWhCUFpnbldLS1V0LXlCS2kyWG93MENCTzV3MDdjWUJHTUlDM3AzQzFIN09LSERELXF2d0ZJWkFiLWhDMnRWaVJaOG14bWVaTnhlZ2YzMXVZQW9wQW9RVVFRNTVwQmF1VGl2SzdQaFRGc1ctVHRxMTU0eTVwUG5JTEQwLWZybUlRaGtaaHY?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 20:55:02 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Man arrested, two officers injured in Man United protest that delayed match - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbTB4ZXdrU1daeDdUaVlTYjBsN18wUFVEWlEyY0cxSnJUQ3VqUTFwdzJHaDhUQ00ybldQRDJPQ3l1UW44Z2pYcUtKRHptdHFUc1I5bmlnX3JON0VVQVFyS0JOaHQ3S04tdjVSNDVSZW1XZERWSjh6SXVwU1lUNG1tQUNnVGpobDNwQ0lERnVnMmx4WkVwYmhoaFk1Q2hFNWVLWFF3S29BX3lidEx2Tmo2UmdYelRFVmVz?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 20:46:49 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 20:19:59 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Huang's 'I don't recall' testimony offers legal cover but angers Congress - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTUYyWURuVXBWbmVlQkhuMUpNRkhpT2JjMllCcklQUjF4Y04ycVpFUXFnSEtSemNLcnNFVW5IZVdpQkIzQmNPSmswaTJqYzV4WElzeWpaVVViSHFjU2cwV3lFYUxmWXFJcTUxdHVPaXpwXzBtd1dTYlBYaENoQ3oxTHloLVhkMjVLNkt3TEhFX0REY0JuLThJYjl2aDhKdnN6bDJUaFFIMUNMcDdXYlktM3o2QkRwdE02SkE?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 19:58:51 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 19:58:12 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Hezbollah chief vows more protests against Lebanese government - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 19:36:54 GMT",
+          "pubDate": "Sun, 06 Dec 2026 01:20:55 GMT",
           "source": "Reuters"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:24:50.204Z"
+      "updatedAt": "2026-12-06T04:12:52.686Z"
     },
     {
       "name": "WSJ",
@@ -274,7 +274,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:24:50.337Z"
+      "updatedAt": "2026-12-06T04:12:52.937Z"
     }
   ]
 }
