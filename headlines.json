@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-19T07:39:03.168Z",
+  "generatedAt": "2026-12-19T13:57:37.142Z",
   "sources": [
     {
       "name": "BBC News",
       "items": [
+        {
+          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 19 Dec 2026 12:37:58 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "US says thousands of Somali refugees could be deported",
+          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 19 Dec 2026 07:27:23 GMT",
+          "source": "BBC News"
+        },
         {
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -17,7 +29,7 @@
           "source": "BBC News"
         },
         {
-          "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
           "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Sat, 19 Dec 2026 03:33:24 GMT",
           "source": "BBC News"
@@ -39,26 +51,32 @@
           "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
           "pubDate": "Sat, 19 Dec 2026 00:33:50 GMT",
           "source": "BBC News"
-        },
-        {
-          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-          "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 19 Dec 2026 00:28:59 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-          "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 19 Dec 2026 00:16:22 GMT",
-          "source": "BBC News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T07:39:01.871Z"
+      "updatedAt": "2026-12-19T13:57:35.711Z"
     },
     {
       "name": "NPR",
       "items": [
+        {
+          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+          "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+          "pubDate": "Sat, 19 Dec 2026 06:58:09 -0500",
+          "source": "NPR"
+        },
+        {
+          "title": "High fuel costs are eating into city budgets, which has a domino effect",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+          "pubDate": "Sat, 19 Dec 2026 06:00:00 -0500",
+          "source": "NPR"
+        },
+        {
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "pubDate": "Sat, 19 Dec 2026 05:00:00 -0500",
+          "source": "NPR"
+        },
         {
           "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
           "link": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
@@ -88,32 +106,38 @@
           "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
           "pubDate": "Fri, 18 Dec 2026 10:26:52 -0500",
           "source": "NPR"
-        },
-        {
-          "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-          "pubDate": "Fri, 18 Dec 2026 09:15:36 -0500",
-          "source": "NPR"
-        },
-        {
-          "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-          "pubDate": "Fri, 18 Dec 2026 09:01:47 -0500",
-          "source": "NPR"
-        },
-        {
-          "title": "Remembering artist, writer and filmmaker Frank Miller",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-          "pubDate": "Fri, 18 Dec 2026 08:12:39 -0500",
-          "source": "NPR"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T07:39:02.011Z"
+      "updatedAt": "2026-12-19T13:57:35.905Z"
     },
     {
       "name": "AP News",
       "items": [
+        {
+          "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander - AP News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 10:35:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents - AP News",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 07:23:50 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed - AP News",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYUMtVjU1UkhaWlRFOERKRmtoUUhhTFU0dkl6dG9hUm9pZE9QalIzb29aWWR2eW80Y2xwV24yT2FrRFFGMFlickRSVjQ0MWJZeDVFcmZVUk9yNzh0em5xLURWTG5CUXUta3VEeHlnQUl4VjB1bTExMmZPYUFORHU5VktfQzVScEpaZm9LTA?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 06:57:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup - AP News",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0ZKYThWaVl4WEQyQWJWRDNjZmh5eEc1dkhmTWFiLUpTNXJmOWdOc2k5RW84cEFJTUgxaHJMLWRpZi1RY21BSWV1TlFsMUdjbVVYZ0lBSTF2NHVMQ0R6UUVUa3ZqbUVnTWJpZV9oMi1kZ01EMlV2QTlZX2k1WXBJUUlaZHB1TU9mLS01Y2kyMA?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 05:54:00 GMT",
+          "source": "AP News"
+        },
         {
           "title": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana - AP News",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGdFN0xadjM5bkRHN29BbjlkUGFnS0tqS2o2VGRxS1VUcVZfNnlwYnhxN1hPQWw4OGpjaGszUXZBMVUyV0k3aDhUanpnSm91SHdsNVFCQmZvVXp5NmRfeVZkakhfalJDSVVlQlpUbkxycDFTSGR0c0thYWk3LTNuUDR0c0xXQUV4?oc=5",
@@ -127,18 +151,6 @@
           "source": "AP News"
         },
         {
-          "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents - AP News",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 05:01:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 03:46:00 GMT",
-          "source": "AP News"
-        },
-        {
           "title": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay - AP News",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXh0eVpEdE5MbzVNLWJjYXlvZ0ZZSFNfWXhfVVZFVmItWVRtRmc3Z1lubXpEOVdRSzY5VHpIYWxoYmdPeTR5akFtZXh5cERTR3poMWtnZTV0RExYZDdOM3RrVGVuT05qRFRuM3dvM1hoLW1ONFp3c0ZlUkFXUkNkMVFwYmVvbDRYQUpMMk96UUxSbFNPbkItTkJMQU1hTDZt?oc=5",
           "pubDate": "Sat, 19 Dec 2026 01:31:00 GMT",
@@ -149,77 +161,65 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5",
           "pubDate": "Sat, 19 Dec 2026 01:05:00 GMT",
           "source": "AP News"
-        },
-        {
-          "title": "Rubio determines Somali refugees without permanent residence can be deported - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXZXb2FJY0RlM0FRUTQ4Ql9YN050Z21KeEI0ZDFQY215OXdvVnZPRkdMT3NUeUgyekQzRmdGN1RzTHdxaTI5aWdldmhwOTdjMkZGLVR4c0VSSHVkNEoxWmNUeEF0SXh1LVFwWjJjQlZTVlh6QjA2bjM5eWRSYU1wSzJDbmV5MUJQbF9NcEtCZ0hwelphakdGRlIwZlhaWDVMVVBWR09aNA?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 00:59:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela - AP News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 00:56:00 GMT",
-          "source": "AP News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T07:39:02.535Z"
+      "updatedAt": "2026-12-19T13:57:36.433Z"
     },
     {
       "name": "Reuters",
       "items": [
         {
-          "title": "Trump administration moves to send Israel $7 billion in arms, NY Times reports - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 06:27:56 GMT",
-          "source": "Reuters"
-        },
-        {
           "title": "Hopes for India coal-mine blast survivors fade as flooding hampers rescue - Reuters",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 06:08:14 GMT",
+          "pubDate": "Sat, 19 Dec 2026 13:08:05 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Trump presses South Korea on trade gap, troop costs at summit - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 05:28:19 GMT",
+          "title": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 12:30:26 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Anthropic expands Claude safeguards on AI research - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 05:19:09 GMT",
+          "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 12:29:46 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Rubio lays groundwork to deport Somali refugees from US - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 03:52:12 GMT",
+          "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 12:10:28 GMT",
           "source": "Reuters"
         },
         {
-          "title": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 02:34:43 GMT",
+          "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 11:57:14 GMT",
           "source": "Reuters"
         },
         {
-          "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 02:15:49 GMT",
+          "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 11:39:40 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Republican-led state becomes first to sue DOJ over Epstein after Trump veto override - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDQzUzVmQUF3aWZBczI2ZU9zTl9NVDhQXzI1NF9EUXVITm05UmlBZnFNV092ZFhkUE9GWUxFeFdjMnlYZ0lIdUdEeHFYQkRwVTliV0NFMUhQdzVsVEl3c3NITTNPU1VSM1JncHR4emNtLXJmNmE2TFhkRHZzQUxFY2ZtWTNXcjYyUmxQdEJsUWZ6TmU4RWtiTWVzSkM2ekt3UV8wandWZUlkcW9yU2RleG9pLWdrc2tWbC1HWmk5MlpMSGM?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 01:46:29 GMT",
+          "title": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDhnSEFyZnFkVmdscDNXUU5qV3BIWFNjRHZiSjI2b2V5SjZfV3psX3ltV3VfVjhmZTc1LUpTRWhtUWg3MkNCdTRUZTlEQlFBU2o0UHZhSEZybjlqUjh6Q3FRMUNUT1RaUVdfUVVQSERaV1VhNHU2NEZTdElsNllYcTFMOVF5bi1Oem9obDloVWlZLTRLbkcyVGRxcjluVkRkbXRDZlpGY2hrMlpYWTl5Uk5vaU4zUW4xa0Y2b3Y4Nnp3bmpmSmt1Z2N5cVBGQQ?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 11:15:35 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Fire at Safran's aerospace plant in eastern France is under control, authorities say - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 10:53:24 GMT",
           "source": "Reuters"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T07:39:02.955Z"
+      "updatedAt": "2026-12-19T13:57:36.876Z"
     },
     {
       "name": "WSJ",
@@ -274,7 +274,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T07:39:03.168Z"
+      "updatedAt": "2026-12-19T13:57:37.142Z"
     }
   ]
 }
