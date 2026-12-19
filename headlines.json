@@ -1,9 +1,27 @@
 {
-  "generatedAt": "2026-12-19T18:14:34.355Z",
+  "generatedAt": "2026-12-19T21:36:55.432Z",
   "sources": [
     {
       "name": "BBC News",
       "items": [
+        {
+          "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 19 Dec 2026 20:38:17 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 19 Dec 2026 19:12:38 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 19 Dec 2026 19:07:20 GMT",
+          "source": "BBC News"
+        },
         {
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -33,32 +51,20 @@
           "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Sat, 19 Dec 2026 07:27:23 GMT",
           "source": "BBC News"
-        },
-        {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 19 Dec 2026 05:13:33 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-          "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 19 Dec 2026 04:47:47 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-          "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 19 Dec 2026 03:33:24 GMT",
-          "source": "BBC News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T18:14:33.003Z"
+      "updatedAt": "2026-12-19T21:36:54.408Z"
     },
     {
       "name": "NPR",
       "items": [
+        {
+          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+          "pubDate": "Sat, 19 Dec 2026 16:00:36 -0500",
+          "source": "NPR"
+        },
         {
           "title": "As in-laws take their property, these widows have no time to mourn",
           "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -100,46 +106,46 @@
           "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
           "pubDate": "Fri, 18 Dec 2026 10:52:14 -0500",
           "source": "NPR"
-        },
-        {
-          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-          "pubDate": "Fri, 18 Dec 2026 10:26:52 -0500",
-          "source": "NPR"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T18:14:33.177Z"
+      "updatedAt": "2026-12-19T21:36:54.532Z"
     },
     {
       "name": "AP News",
       "items": [
         {
-          "title": "A’ja Wilson and Bam Adebayo announce they are expecting their first child - AP News",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlBkYmcyRzFhR3p2MVVzdGJ2ejVsSXd1MS1qaWs5S25sNXgwS2RVbzEzZmZiaHp2Y0h6UmZJNGRwRFRaQnlqb3BOVGhLWDFBVGxJWUlHeWRKcjFPVFVHTXQzV3dSbGc1WmR4YzZUZHlhMzAtN0RqdzhtdERYTktwS3RiUlFNWm01blhjeUw2MWdkUTRUZF9PWVROSHg?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 16:54:40 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "France deploys 70,000 police and imposes restrictions on cost of living protests - AP News",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 15:52:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander - AP News",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 14:56:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response - AP News",
+          "title": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response - AP News",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 14:23:00 GMT",
+          "pubDate": "Sat, 19 Dec 2026 19:34:00 GMT",
           "source": "AP News"
         },
         {
-          "title": "Vance is taking center stage at the Turning Point conference as he considers a run for president - AP News",
+          "title": "Second Google engineer resigns publicly amid AI concerns - AP News",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 19:26:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together - AP News",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlBkYmcyRzFhR3p2MVVzdGJ2ejVsSXd1MS1qaWs5S25sNXgwS2RVbzEzZmZiaHp2Y0h6UmZJNGRwRFRaQnlqb3BOVGhLWDFBVGxJWUlHeWRKcjFPVFVHTXQzV3dSbGc1WmR4YzZUZHlhMzAtN0RqdzhtdERYTktwS3RiUlFNWm01blhjeUw2MWdkUTRUZF9PWVROSHg?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 19:23:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed - AP News",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 18:34:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed - AP News",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYUMtVjU1UkhaWlRFOERKRmtoUUhhTFU0dkl6dG9hUm9pZE9QalIzb29aWWR2eW80Y2xwV24yT2FrRFFGMFlickRSVjQ0MWJZeDVFcmZVUk9yNzh0em5xLURWTG5CUXUta3VEeHlnQUl4VjB1bTExMmZPYUFORHU5VktfQzVScEpaZm9LTA?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 15:25:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Vance faces difficult reception at Turning Point as he tries to rally crowd after midterm defeats - AP News",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVlJdXZvTTduRjNOa3dzWW91TzNuZnVuZE1oc3J4cWZfX0NSdnk4NUZTc0s0SWFqYzVZaGpKbURLX1lqa2NNa0VvQVJ1Y2NFdERLSElGOUZpaF9rQWhISXZZc3J6dEFianhWUDVic0FrdFRHTDFla3E1MHV0OTNndXpDVFpEZWdScldwRmozenBqZENxeGJlbERESzVnb1R4azlmSmhJTEc4dHFa?oc=5",
           "pubDate": "Sat, 19 Dec 2026 13:57:05 GMT",
           "source": "AP News"
@@ -155,71 +161,65 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObG9NMmVPN3llTkg2NWNGWVFmWkRRYnR0M2U1UHpkcHpSbkJnZGlBdldNNlNYRXR2ZkhQdllCS1pxb254NG9HMFZWdTNsM245UXdsd3Q2XzRxRVdqZmVoVWRWUWJXUlVWelNHU2pVdHJ0TktRQ0tQazhmUDVWRDRUMEZLOWZrMFByd3llTzVqblh5Q3FKYUM1UDlsUmtjTWZwYzF2bEJRbjY?oc=5",
           "pubDate": "Sat, 19 Dec 2026 13:25:00 GMT",
           "source": "AP News"
-        },
-        {
-          "title": "Trump's DC National Guard mission is poised to rely on fewer Republican-run states for troops - AP News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWtET2hubXhCSjZvRFQzRkNuRndYS3BaaWZHM2RSQVg1VGNjTVU5Q1VnLTlwbU1mWGhwT29JNlJCWFQyZGZkcHNKVjdoVWFKSEdHSUdSNHhtY05EbnJvMkJUUWNpTnF4ckhVdTk3blNkTFdjb2RKOXJNd2w2Nm1IQzY4SFIzTzVkbE9palJ5Q2MxM1lNaTNMbmM4TWJ2UlBSTi1iZFp4NXo3MHRfZ3RJ?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 13:12:00 GMT",
-          "source": "AP News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T18:14:33.731Z"
+      "updatedAt": "2026-12-19T21:36:54.985Z"
     },
     {
       "name": "Reuters",
       "items": [
         {
+          "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 20:21:06 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 20:09:43 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 19:47:32 GMT",
+          "source": "Reuters"
+        },
+        {
           "title": "Mexican waterways choked with waste from booming tequila industry - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 17:37:47 GMT",
+          "pubDate": "Sat, 19 Dec 2026 19:42:26 GMT",
           "source": "Reuters"
         },
         {
-          "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 17:36:53 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping - Reuters",
+          "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush - Reuters",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 16:50:09 GMT",
+          "pubDate": "Sat, 19 Dec 2026 19:26:20 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 16:34:17 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 16:03:15 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Nvidia board consulted US national security officials before Huang's return - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 15:58:27 GMT",
+          "title": "Costa Rica extradites suspected drug trafficking ringleader to US - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVloYUlfRG5sT0xlOXhGdVR2b3E4NUdlaVl3SFZKbG5RLWlfWTlRVzBraTk3M1YyUS1WUUo2TGhnVGROWWhpVDREVDJGVVg1U214WEstbTlLMjZBZG5wcUNibTVlUVRkcGJ0ME1kTXBRNl9vZkl1TEZjTlZlcm9JenNRbnhORVc1dUNqb1YyQ21mNXEtcmswTkFJTU8xOEdaczR1bXExSWFzV3JBbXNWS1JuUQ?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 18:51:47 GMT",
           "source": "Reuters"
         },
         {
           "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 15:41:48 GMT",
+          "pubDate": "Sat, 19 Dec 2026 18:13:58 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 15:32:54 GMT",
+          "title": "Grief and anger mount as death toll rises to 50 in India mine blast - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 18:11:42 GMT",
           "source": "Reuters"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T18:14:34.154Z"
+      "updatedAt": "2026-12-19T21:36:55.377Z"
     },
     {
       "name": "WSJ",
@@ -274,7 +274,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T18:14:34.355Z"
+      "updatedAt": "2026-12-19T21:36:55.432Z"
     }
   ]
 }
