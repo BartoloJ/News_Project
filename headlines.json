@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-25T22:05:54.868Z",
+  "generatedAt": "2026-12-26T02:32:41.498Z",
   "sources": [
     {
       "name": "BBC News",
       "items": [
         {
-          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 25 Dec 2026 21:15:05 GMT",
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sat, 26 Dec 2026 02:03:46 GMT",
           "source": "BBC News"
         },
         {
-          "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 25 Dec 2026 21:14:34 GMT",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Fri, 25 Dec 2026 21:15:05 GMT",
           "source": "BBC News"
         },
         {
@@ -54,11 +54,17 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:05:53.819Z"
+      "updatedAt": "2026-12-26T02:32:40.930Z"
     },
     {
       "name": "NPR",
       "items": [
+        {
+          "title": "Faith leaders warn AI personhood would harm society",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+          "pubDate": "Fri, 25 Dec 2026 17:23:20 -0500",
+          "source": "NPR"
+        },
         {
           "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
           "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
@@ -100,20 +106,50 @@
           "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
           "pubDate": "Fri, 25 Dec 2026 04:47:36 -0500",
           "source": "NPR"
-        },
-        {
-          "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
-          "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
-          "pubDate": "Fri, 25 Dec 2026 04:47:07 -0500",
-          "source": "NPR"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:05:53.941Z"
+      "updatedAt": "2026-12-26T02:32:41.005Z"
     },
     {
       "name": "AP News",
       "items": [
+        {
+          "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession - AP News",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ09idXJwemc0WEYtc29Jc2RPZGN5M1JjSWdoZThpd0hobWtHdEUzZzZtTHZNZ0V2OHpXcVhkMG44b0JFTi1Qcld0c21oSEhNWWM0a0U4OXU3ODhLWDdEbUtXaWNqVUw2T2hqT05TMUp6SmtaLVVBckEtb3dMVUJORmwydzYyc0ZMZlBoMlI2bnJoVGZBX19COGdEWXZibFFGQzVZc0UtWlZxNlhfSjIw?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 01:31:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "‘Million Dollar Baby’ actor Hilary Swank announces the birth of her third child - AP News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3JieE0zVlhHQkoybzZhSGM5ek1vMzFVZkx4a2Y2bmU3djg5bWxQN19Kc2RFTGstUWE3QnNXc2hhc1BLc1AxMEtHa1JFNDNFZnVFcG16S19YZ0lXbzZWd0xkYUNWYzBjTjg5TlF3MFNYbWFqNmp1M093dWFZdWZ4cm9BQU44aWpJNG1pa3Y3U0lXY1U3eWc?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 00:05:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai - AP News",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkxjUmF5YzZPVkI5clVaLW1VcnlFa2Vmb0ZGLXZjbGdRelpFb3BBajNnQ1hpcE5WRzQ3UklLT2ZBbWdNazJ5cU1tN1piaXRyM2hhRmZzeThJazJiV3pkVzRkSEV2c05VVFhQSk40WlZRaEVQZFdpTGFfQTV4dGxOMnhta293SDl6S3UzUEdVcGpFUEtFeUlzOTRZUnQ?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 23:59:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 22:40:16 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 22:18:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp - AP News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 21:29:00 GMT",
+          "source": "AP News"
+        },
         {
           "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news - AP News",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
@@ -125,50 +161,50 @@
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaG5Jcnl5UzBNQXJTdHNqeXlGMTExZHQ5WXZ4M19hT19XVXkzbFFxdU1EOHlpRzFoRUo3VWhuTXNWVmFFUUYySDBkZW9tYjJIZUJfRTBlX28xZXlSMjRESkFfOWtCZ3JRZEFSOThtUmdqQWNIdHRCakRIUkNIRGxiczVNci1ySGxoZlpHbktWYmZtY2EzT0ZmdXZ5N1hiY1BKS1JYQlczeGVrY0xSREQtQWln?oc=5",
           "pubDate": "Fri, 25 Dec 2026 20:13:00 GMT",
           "source": "AP News"
-        },
-        {
-          "title": "Visa executive working at FIFA World Cup says hotel won't pay for losing $100,000 in jewelry - AP News",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnBySjhURk9kWVZLMjR5a2NfTnIyNHpiczNLc3JvMXpUcVo0SG5aOW9uaGxfVlQxcGx5SzlwQnluT0IxVVNXSS00dlBlVWJNWk1vNkVVWk1NUVBobzNkZk1mTkg2V2Z6alQzdmstVEhqV2JsbzhDc3Z4dU4tbEs3Y2JfZkduWW5hOWhPVnFUdkQ?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 20:12:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWs0bjZtbW00TngtSUxLVVV0Zncxd3pMVWxMcTQyeHdOMzItR0x0V2ZCMmdmTVp3dUtHSkc3TUtLSWQ1cUIyVHlsODljZV82Y2RjZ0Zmd3FhaTZtNlg0WVUxNzlCS282Mks0dnQ0QXo2U1RzbEtNNGg0WnFFdjNid3QzM0pNVkFYMG5FcWYxNjRuS0VESVBIV1ZLZkhNMUVZOHh1VjZxMllZSUU?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 20:01:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 19:49:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Latest news - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 18:53:17 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 18:19:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Trump questions suspected Russian sabotage behind Serbia blasts - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 17:06:00 GMT",
-          "source": "AP News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:05:54.376Z"
+      "updatedAt": "2026-12-26T02:32:41.048Z"
     },
     {
       "name": "Reuters",
       "items": [
+        {
+          "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 01:26:15 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 01:13:41 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUxnMEt3ckxqUVdZS1h3WWl3STI4MzNYOGpsdU1sTk5teEhEallONno0dU5faERuZmFZYUpPOVFaUUM5YVB4ODhaay1nYkwya0piM3BScEVQOFNOd3Jid3JUSXpDZ0xTbEs1UnhzTHBTM1k5N0ZoVjZ6dVFNUGFPYkJQZnVIZlE4UU0xdzJ2c2l4VFZmczZsdTBiMlJlSnFPbS15LW56YkQ4RVFadFRXUTlkYlpTc3kzdWc?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 00:59:09 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 00:58:44 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 00:34:22 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 00:10:31 GMT",
+          "source": "Reuters"
+        },
         {
           "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
@@ -176,50 +212,14 @@
           "source": "Reuters"
         },
         {
-          "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 21:18:05 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 20:49:29 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 20:32:24 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 20:18:51 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 19:11:13 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Finland says object it shot down was likely to have been a Russian cruise missile - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 18:11:14 GMT",
-          "source": "Reuters"
-        },
-        {
           "title": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 18:00:42 GMT",
+          "pubDate": "Fri, 25 Dec 2026 21:20:09 GMT",
           "source": "Reuters"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:05:54.751Z"
+      "updatedAt": "2026-12-26T02:32:41.446Z"
     },
     {
       "name": "WSJ",
@@ -274,7 +274,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:05:54.868Z"
+      "updatedAt": "2026-12-26T02:32:41.498Z"
     }
   ]
 }
