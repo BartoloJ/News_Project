@@ -1,25 +1,37 @@
 {
-  "generatedAt": "2026-12-27T05:11:11.386Z",
+  "generatedAt": "2026-12-27T11:58:40.798Z",
   "sources": [
     {
       "name": "BBC News",
       "items": [
         {
-          "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-          "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sun, 27 Dec 2026 04:12:33 GMT",
+          "title": "Beirut flights to resume after street protests stopped air travel",
+          "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sun, 27 Dec 2026 09:18:03 GMT",
           "source": "BBC News"
         },
         {
-          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
           "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sun, 27 Dec 2026 00:40:13 GMT",
+          "pubDate": "Sun, 27 Dec 2026 09:13:58 GMT",
           "source": "BBC News"
         },
         {
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sun, 27 Dec 2026 08:33:11 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+          "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Sun, 27 Dec 2026 07:26:19 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
           "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sun, 27 Dec 2026 00:38:41 GMT",
+          "pubDate": "Sun, 27 Dec 2026 06:48:17 GMT",
           "source": "BBC News"
         },
         {
@@ -39,26 +51,38 @@
           "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
           "pubDate": "Sat, 26 Dec 2026 23:05:52 GMT",
           "source": "BBC News"
-        },
-        {
-          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-          "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 26 Dec 2026 23:03:13 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-          "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 26 Dec 2026 20:45:16 GMT",
-          "source": "BBC News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T05:11:10.193Z"
+      "updatedAt": "2026-12-27T11:58:39.495Z"
     },
     {
       "name": "NPR",
       "items": [
+        {
+          "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+          "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+          "pubDate": "Sun, 27 Dec 2026 05:01:00 -0500",
+          "source": "NPR"
+        },
+        {
+          "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+          "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+          "pubDate": "Sun, 27 Dec 2026 05:00:00 -0500",
+          "source": "NPR"
+        },
+        {
+          "title": "The president is now in charge of picking the head of the Copyright Office",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+          "pubDate": "Sun, 27 Dec 2026 05:00:00 -0500",
+          "source": "NPR"
+        },
+        {
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "pubDate": "Sun, 27 Dec 2026 02:31:29 -0500",
+          "source": "NPR"
+        },
         {
           "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
           "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
@@ -82,144 +106,120 @@
           "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
           "pubDate": "Sat, 26 Dec 2026 10:10:21 -0500",
           "source": "NPR"
-        },
-        {
-          "title": "Perspective: Another year, another chat with the man in the big red suit",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-          "pubDate": "Sat, 26 Dec 2026 08:00:00 -0500",
-          "source": "NPR"
-        },
-        {
-          "title": "Boko Haram attack kills dozens of Chadian soldiers",
-          "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-          "pubDate": "Sat, 26 Dec 2026 06:32:03 -0500",
-          "source": "NPR"
-        },
-        {
-          "title": "How one family went from auto shop owners to environmental campaigners",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-          "pubDate": "Sat, 26 Dec 2026 05:00:00 -0500",
-          "source": "NPR"
-        },
-        {
-          "title": "Ahead of 2028, Vance navigates the VP trap",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-          "pubDate": "Sat, 26 Dec 2026 05:00:00 -0500",
-          "source": "NPR"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T05:11:10.403Z"
+      "updatedAt": "2026-12-27T11:58:39.775Z"
     },
     {
       "name": "AP News",
       "items": [
         {
-          "title": "Latest news - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 03:46:10 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "- AP News",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnVMZHVPUUw3anExdVdyYi1VM2tWNVkxMzFXb29oQk9sWGhMX29ETWdnc3ZuQUFBS3NmTGRwNjFXZjBrdUhXWU5RTS1BOTE2eHRrLTlwZTZrOGprQnZ4c2xSUkVZOU9uUTh1cnhUV3REOGpEUkR2SzhSaU5vYm93ZHdmZlNibjdyZFhjc0tkWkQ3TkZiYl9aQ0Z2bjhRbm1mX3c?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 02:43:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement - AP News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 02:31:00 GMT",
+          "title": "Gadi Eisenkot - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8waVFqdTFFcXdmTlBoY0RNTWsxbzZ1M21XWFVVdHdxSkRhUnhiRTVOemh5TzlYT1NqZkc3bFA1Y1JNQWVqdjdHazRiRE8?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 11:56:44 GMT",
           "source": "AP News"
         },
         {
           "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
           "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 01:24:54 GMT",
+          "pubDate": "Sun, 27 Dec 2026 11:50:47 GMT",
           "source": "AP News"
         },
         {
-          "title": "Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnhQM3hCQTJodlJrLU5xa01HMVlOMGI1aDhsSFkweDBXZ0RhUUZyc1A0dGNMbFhaU0pPVGNvTnhXSi1UWFV6UXpVdkNPR3pEMHVqdmJrYU0yTUQ0NnhuUzdaN0xtdnRNZFRaVmxjNDlmTHNZOFNCZnR0WGF3dDFnUTVxUVkteWFHS2VQdmlIcUlpNDREdjV6QVkxcnRYczlRNkZtczdn?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 00:53:00 GMT",
+          "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 11:38:52 GMT",
           "source": "AP News"
         },
         {
-          "title": "Fire in a Brazilian retirement home kills 14 people, officials say - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 00:30:00 GMT",
+          "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says - AP News",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 09:50:00 GMT",
           "source": "AP News"
         },
         {
-          "title": "Dane Eisenmenger throws for 3 TDs, Illinois beats North Carolina 35-14 in Duke's Mayo Bowl - AP News",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcTBYS0ltUzRxb25IWXBtWFVoYU5sZWZqSzIwajVwMFF3eVZZM0pmY3ZyODRUZmpGSTBvTllseW9PMHlkX1dGendRcTNzOEo0SFkwX1Q0YkVqS3NZQllpdXJFMGxYa05sV0w4NnFtdm9uZlZMWXNLNVQzUmJVY0d5NFRwbjl0cTNwNXMwMzRlbXhWUXM?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 00:08:00 GMT",
+          "title": "A helicopter crash on a Nepal mountain kills all 4 aboard - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 09:21:44 GMT",
           "source": "AP News"
         },
         {
-          "title": "Kwanzaa marks 60 years as Detroit and other cities plan public celebrations - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHRqUkdySEZrdlNqZ2RsUkxSc3N5bDZ2ZFhmdDNrTHVscXdCTU1EeUs4R1llR3B4bG1Lbnd1RkZYb2FrVlZXeDdfM1dPazZuR2QzeU44T3FIeHktX2QzS1JHWWdURU9SNE5GWjVWLVNPcWEyR1RCWDE1MWlDaFBMay1MaDdMYWJuVUl0dVRYeFZNZUd0ODAyOGxqZS1rRDBJczRZcTh6Zw?oc=5",
-          "pubDate": "Sat, 26 Dec 2026 23:52:00 GMT",
+          "title": "AP News - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYm8zZC1SM2trY0lIdDBoR3lrT3dwbmtxQjRzZ1Z5R3NvaDF2WHVXVXlfTS13TkZMOENNZXAyeXNHX0hlQVBMZFhTdkV1YW9PbUxjTGhSYWY4a2VLZFQ0bVRBSzdzVml5eTU4NjkxRlJHXzBPZFBDblpJZy1mQjB1Y3piTHJZbzFHbXVpNXZxOUVZRlk2N19tMm81RFlNdlpBcnRoRlpwWQ?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 09:02:57 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 08:22:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Latest news - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 07:44:22 GMT",
           "source": "AP News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T05:11:10.807Z"
+      "updatedAt": "2026-12-27T11:58:40.168Z"
     },
     {
       "name": "Reuters",
       "items": [
         {
-          "title": "Israeli military kills Hezbollah commander, group says - Reuters",
+          "title": "Four killed in Nepal helicopter crash - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 11:28:28 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "China completes US trade barrier probes, holds back findings - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 11:24:02 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 11:11:58 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Switzerland's Rieter to cut 100 jobs at Heinsberg plant in Germany - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ2ZMQlptQUtacjh2VEFMWll1LUViWGJPWWc4eDRmS3owLWNISWxKXzZOUGRHTWRNSjByeHpPeDVXYWZVcTc3VzBoUHZwZ2FxbHdlVjhqem1YX052eGdEVEpXdGV2cG5FYVdxTEk4N2d4Y1AtZGRneXdCRlhvTE1BZ2hTZXFycVlaQVRlMlVvUXhLZTN0cHBGWmFCOEp0VElOX0FTZkRLcTl3SWVfMThMd09WX05oUQ?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 10:39:18 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 09:54:56 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 04:51:43 GMT",
+          "pubDate": "Sun, 27 Dec 2026 09:50:46 GMT",
           "source": "Reuters"
         },
         {
-          "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 02:43:15 GMT",
+          "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 09:49:21 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Blackhawks F Patrick Kane expected to return Sunday vs. Flyers - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3ZSM2xPcHNiSjEzWlhWZVFYUXFTYms5cjZhLUlJbjlqR2kyU2pYOFFQa09pWms1WjZ2RmMtWElHQ3pNWkVKbU9aaHhrOXEzWElNeVctVFJVal9mNFFqeEVYZXhKcEtTaFJRMTZ2Z2F0RUYwQ2ZUSnhCZTRiYXFfZVFjY0s1eTZGbVpPdllveUJ3X19YaHI1MWd6UmNDSTNjWlhOZEFaTm1PZw?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 02:33:33 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 02:29:10 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Spurs' Victor Wembanyama (ankle) doubtful for Sunday vs. Hawks - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamV6cldERXljZHl6VFdlNnllWkVUOTJNM2hqNlVnVV9pWTFRNWpmTjBPSlRIZnl2Wm04ZC14NXdLNWhUTjFQX3pNMm1sVE5xQ2tXRGtHM3FDQ1Z0QkhQRF9FNHoyeUpSSEh1SzJ1LXBVRVF0LUFhTXZMZGdESlZRVm1UbUNKTnNuTWdxTGVIdDd1V0xyOWNXUDlaNk1Rek5xYk9LaA?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 02:03:03 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Three children, one woman stabbed to death in Florida - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 01:29:46 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 00:42:33 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Chilean court orders extension of shutdown at Anglo American's copper mine - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 00:39:37 GMT",
+          "title": "Israeli shelling damages water pumping station in southern Syria - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw?oc=5",
+          "pubDate": "Sun, 27 Dec 2026 09:42:19 GMT",
           "source": "Reuters"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T05:11:11.220Z"
+      "updatedAt": "2026-12-27T11:58:40.561Z"
     },
     {
       "name": "WSJ",
@@ -274,7 +274,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T05:11:11.386Z"
+      "updatedAt": "2026-12-27T11:58:40.798Z"
     }
   ]
 }
