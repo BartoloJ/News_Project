@@ -1,64 +1,82 @@
 {
-  "generatedAt": "2026-12-31T20:05:33.894Z",
+  "generatedAt": "2027-01-01T01:32:57.405Z",
   "sources": [
     {
       "name": "BBC News",
       "items": [
         {
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Fri, 01 Jan 2027 01:08:55 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 31 Dec 2026 23:49:15 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+          "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 31 Dec 2026 22:01:34 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 31 Dec 2026 21:46:27 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 31 Dec 2026 21:12:28 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 31 Dec 2026 21:09:02 GMT",
+          "source": "BBC News"
+        },
+        {
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 31 Dec 2026 20:15:31 GMT",
+          "source": "BBC News"
+        },
+        {
           "title": "California's Rose Parade postponed for first time ever over relentless storm",
           "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Thu, 31 Dec 2026 18:59:27 GMT",
           "source": "BBC News"
-        },
-        {
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Thu, 31 Dec 2026 17:53:40 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-          "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Thu, 31 Dec 2026 17:09:13 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Why has the US banned Chinese cars?",
-          "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Thu, 31 Dec 2026 15:16:36 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Thu, 31 Dec 2026 14:55:56 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Thu, 31 Dec 2026 12:33:17 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-          "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Thu, 31 Dec 2026 11:08:35 GMT",
-          "source": "BBC News"
-        },
-        {
-          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-          "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Thu, 31 Dec 2026 10:52:37 GMT",
-          "source": "BBC News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T20:05:32.849Z"
+      "updatedAt": "2027-01-01T01:32:56.407Z"
     },
     {
       "name": "NPR",
       "items": [
+        {
+          "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+          "pubDate": "Thu, 31 Dec 2026 18:16:36 -0500",
+          "source": "NPR"
+        },
+        {
+          "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+          "pubDate": "Thu, 31 Dec 2026 17:52:55 -0500",
+          "source": "NPR"
+        },
+        {
+          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "pubDate": "Thu, 31 Dec 2026 17:50:49 -0500",
+          "source": "NPR"
+        },
         {
           "title": "2026 was the year that AI became impossible to ignore",
           "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
@@ -88,138 +106,120 @@
           "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
           "pubDate": "Thu, 31 Dec 2026 05:00:00 -0500",
           "source": "NPR"
-        },
-        {
-          "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-          "pubDate": "Thu, 31 Dec 2026 05:00:00 -0500",
-          "source": "NPR"
-        },
-        {
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-          "pubDate": "Thu, 31 Dec 2026 04:56:52 -0500",
-          "source": "NPR"
-        },
-        {
-          "title": "Morning news brief",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
-          "pubDate": "Thu, 31 Dec 2026 04:48:34 -0500",
-          "source": "NPR"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T20:05:32.898Z"
+      "updatedAt": "2027-01-01T01:32:56.477Z"
     },
     {
       "name": "AP News",
       "items": [
         {
-          "title": "Latest news - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 18:05:17 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 17:40:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Average US 30-year mortgage rate rises to 7.25%, the highest in six weeks - AP News",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWm95ZEFOSm1McWc2NWNRQnZyM3JXNUM1UWdvVlF5dTVuYS1vN3ZZVTFXOHZLaU5FNlphcDY0bGV0OUR2YUxCQWlNX0NhUm9zRk1sSTZhZkkyemRKV3JaU1lNdTMwLW9qbXpTcjN6NmIzczRIcmJLZ05jNDYzdC05SUx2M2ZBaGczdHRXanA0a1N4Zw?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 17:35:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers - AP News",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 17:28:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech - AP News",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 17:17:47 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains - AP News",
+          "title": "Massive winter storm drenches Southern California, and blizzard conditions hit the mountains - AP News",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 16:54:00 GMT",
+          "pubDate": "Fri, 01 Jan 2027 01:16:00 GMT",
           "source": "AP News"
         },
         {
-          "title": "Fireworks light up Sydney and Auckland as the world welcomes 2027 amid heightened security - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdkNnaEpuTWFVa29ndEUwVnFfRVJOcm9JcW5idVd0WWpaS2FsMEJRNHNLRXhfbHRtc1hiTmUyVklWU09HQWtXeHF4elM0U2pCN1BOOTRGRXdodHcycXVVdDdhZkg3WGpjZC05M0NPYzQwQ1FWeE9qQVFmMkVZNEZzX3BNbU91NUh4WEgzMEt2aHM2S2xiRGpTMnNrSVpJcFJLZkE?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 16:43:00 GMT",
+          "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 23:43:00 GMT",
           "source": "AP News"
         },
         {
-          "title": "Key panel set to approve Trump's Washington projects days before Democrats take over Congress - AP News",
+          "title": "Rose Parade will go ahead Saturday after historic delay, officials say - AP News",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTRvTmtZU2dZbVRTV3dwQllDX29yemZwczZYZG5rN2FOZnZVXzdMMWxQcVBEMnBWZDhGY2ZNSGxQTzh3clpRQ2tqaF9XY2lQbDd1TlBvVnBVdGtGRTlGeFJiMlV0UXR3QkMxaGZDVmhveU00U1l1akk5OUdrc25iTlFUTHJ5Q2pKczlEWklfdHhzR215UVFlNF9Oaw?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 23:37:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition - AP News",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 16:32:00 GMT",
+          "pubDate": "Thu, 31 Dec 2026 23:37:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Families of the 67 people who died in 2025 midair collision become lobbyists for bill Trump signed - AP News",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSzRyOXpCUWJROFpRMzNHUV9iQ1JkdUZpa2hXajJHT1Fqc0RoajczX0s1M0RqaElfRjlyVGZFNnMydHRRTjJMbW91TktXUmZoM2o5ZjVOdnowQ1Q5SzRIeXVkVnJNTk04VEJxVHFRRF9VbWxtYTY5LVhNZkxrX3RmTXB5VjU1bmxWM2VZazhhVEVQT0E?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 23:22:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Chief Justice Roberts says risks for judges have spiked but security needs have been met - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVG5DaW83UXJZc1FfTGJnRnJvd2dTTlF0THZPaTdOcEd2aUlnNVZOdFRHdWp4dlVsT3RBWG1BUDhZOFhFbnBycUxPcUZIVkt2eDJ5V3NkYzBYUTJWWjVlenJGaU05WDFGYVBxeEptZVpCdEJxOHFyR0tMdFctbHZPYlF1c2FIbFZrRW1DV0g2VjNDdmtGX2VLN0hrRWtiV3VIQVBPeA?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 23:07:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Britain enacts groundbreaking law to create a smoke-free generation - AP News",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 22:51:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "John Connolly Jr., the ex-FBI agent convicted of tipping off ‘Whitey’ Bulger, dies - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTByQ0tDOGV2NmhGMDd2UHZrZTVXUnpMYy11UDdqZkFJemkyY3NsdUQxYjc5YUwzbmExMjRycnFSVHQyRkwzZkhMVVl5U1VtYzFvcWw1RE83dHd3dmpkVzM4alRaODVSWmV2SlVXdjhUS2JHdXRzZWdBQVNBb2M0ZEt2OTlTWDYxeUc0UDBfR29jT0Vhc083NnAyNkxrTE13VUE?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 21:45:00 GMT",
           "source": "AP News"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T20:05:33.432Z"
+      "updatedAt": "2027-01-01T01:32:56.974Z"
     },
     {
       "name": "Reuters",
       "items": [
         {
-          "title": "Trump signs US aviation safety bill after fatal air collision - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 19:21:24 GMT",
+          "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+          "pubDate": "Fri, 01 Jan 2027 00:47:09 GMT",
           "source": "Reuters"
         },
         {
-          "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 19:19:55 GMT",
+          "title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+          "pubDate": "Fri, 01 Jan 2027 00:31:24 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 19:14:08 GMT",
+          "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+          "pubDate": "Fri, 01 Jan 2027 00:15:14 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Precious metals market report will not be published on Friday, Jan 1 - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 19:03:45 GMT",
+          "title": "S&P 500 advances for 2026 despite losses in final four months - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 23:47:38 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 19:01:55 GMT",
+          "title": "Trump-backed golf course wins approval as allies rush to reshape Washington - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 23:39:48 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 23:30:44 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 23:29:14 GMT",
           "source": "Reuters"
         },
         {
           "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 18:49:11 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Hackers breached Datadog system and accessed sensitive data, The Information reports - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 18:32:35 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Armed military vehicles and soldiers posted in Cuba's capital days after US attack - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmlmcmY5eEoxd19qWG85V0laMDBDS0Fjd1kyNEN5T3lsUl9vWlNleEFfeHpzRnVTTFgwWTUteHhvcy1Qa243M2xWcncwVmU0ZEVCVDhKRVVwWnhRbkVpMEVIVlRqYXh4NU1GVjN6dmVaMmRVdXRmVlRidnFZQS1NaEtmdzc5VHlfcS14R19fS1FzRl9fbkhtMWUxU19Yc2hIUnhBRjI0SXFnaTNfVV9KOWV4azQ0Zmx1U0czVg?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 18:14:59 GMT",
+          "pubDate": "Thu, 31 Dec 2026 23:26:00 GMT",
           "source": "Reuters"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T20:05:33.825Z"
+      "updatedAt": "2027-01-01T01:32:57.353Z"
     },
     {
       "name": "WSJ",
@@ -274,7 +274,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T20:05:33.894Z"
+      "updatedAt": "2027-01-01T01:32:57.405Z"
     }
   ]
 }
