@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:59:10.974Z",
+  "generatedAt": "2027-01-02T05:52:31.928Z",
   "sources": [
     {
       "name": "BBC News",
@@ -54,11 +54,23 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T23:58:54.490Z"
+      "updatedAt": "2027-01-02T05:52:30.590Z"
     },
     {
       "name": "NPR",
       "items": [
+        {
+          "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+          "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+          "pubDate": "Fri, 01 Jan 2027 22:38:24 -0500",
+          "source": "NPR"
+        },
+        {
+          "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+          "pubDate": "Fri, 01 Jan 2027 20:13:46 -0500",
+          "source": "NPR"
+        },
         {
           "title": "The U.S. and Israel have launched new strikes against Iran",
           "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
@@ -94,132 +106,120 @@
           "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
           "pubDate": "Fri, 01 Jan 2027 04:17:40 -0500",
           "source": "NPR"
-        },
-        {
-          "title": "New year, new chapter",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-          "pubDate": "Fri, 01 Jan 2027 04:17:05 -0500",
-          "source": "NPR"
-        },
-        {
-          "title": "Morning news brief",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
-          "pubDate": "Fri, 01 Jan 2027 04:03:42 -0500",
-          "source": "NPR"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T23:58:54.621Z"
+      "updatedAt": "2027-01-02T05:52:30.728Z"
     },
     {
       "name": "AP News",
       "items": [
         {
-          "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains - AP News",
+          "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again - AP News",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 04:44:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Here’s where things stand as US and Israel attack Iran and Tehran responds - AP News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 04:35:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran - AP News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPck5CRW9VaWFlZTJuUmRQSDMydFJ2MHc2X080LU9TTnNheHhkeXZXVklGTUNvWHNNdzRhb2R4LVN6emJRNUZBTEZReGlsWmJXeVpCWHk5ZXZ3UWJOQXRON3VoclVPX3lGU0loQUlRU2pNTmZRQVM3WDg4aUdvX3U3bTNQUmxwTmxJMlIyOFVhZjBsRW43NzRkMEZB?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 04:29:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes - AP News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 04:07:28 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Iran's Supreme Leader Ayatollah Mojtaba Khamenei is a secretive figure, not seen since the war began - AP News",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0VsZ25Sdm1DQXdLWktHaDdFWDQ0eVphaXlqWTVZMndPdlJVNHdzcEVZT28wWTEwX0hmU1FhdlpkQjJhQk5pUDNfc1NqRzhwbG9Wc2JybmxLQktSVkdOaWFqTEw3Z1RVOGtzVlFKcHRDOE85YjVGc1NxLXRKSGtxMTdRZmdGczFYWkhVZTZBR0pnbmdrbC1z?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 02:47:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba - AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 02:27:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard - AP News",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 16:38:00 GMT",
+          "pubDate": "Sat, 02 Jan 2027 02:27:00 GMT",
           "source": "AP News"
         },
         {
-          "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow - AP News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 16:38:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 - AP News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 16:24:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Iran will meet with regional foreign ministers as tensions rise, and other Mideast news - AP News",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 16:03:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations - AP News",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 15:59:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 15:40:52 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike - AP News",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenA2ZWFpbl9CdGVVMmwtRThvWHFvamxySTB1aExOZVBqVXFvakx3Rk1fN2dNaHVIM21pMzlDanZjNWhhM3MzdFlFU0s4MFZQeUVkc1RDdEEtbUMwaTV1Vm1CNmtfZ21BamxQcjRJSXVvRU44Q1U1OElYVmN1ZEFMSWZUUklZU3lSX0hGYg?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 15:38:00 GMT",
-          "source": "AP News"
-        },
-        {
-          "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1NhVFV6X0d3SHVtYXQ5VTc0ZkRLTlJwdlRYUjVpRW10bTkyUURLM2J0TUtsQVN5dnBROFduTS1EeWpsUWtMeUZPV2lJR3VTYXctUVQxd2xIdUZfS2J4YmFzYXlJekpDb0YyOG5uUkMxcEdfTDJ1X3dSNjN1OVNiNHQxd0ZSRFRWdFJXMHB0R1ViMG85b3lRLXpR?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 14:51:00 GMT",
+          "title": "JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet - AP News",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 01:59:00 GMT",
           "source": "AP News"
         }
       ],
-      "ok": false,
-      "updatedAt": "2027-01-01T18:00:08.138Z"
+      "ok": true,
+      "updatedAt": "2027-01-02T05:52:31.297Z"
     },
     {
       "name": "Reuters",
       "items": [
         {
-          "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 17:13:59 GMT",
+          "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 04:55:10 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 17:06:10 GMT",
+          "title": "Dubai airport says some flights are delayed or cancelled - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 04:54:19 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 16:56:05 GMT",
+          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 04:26:58 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 16:35:43 GMT",
+          "title": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 04:23:43 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Cuba says drones built at bombed military site were strictly for defense - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 16:35:36 GMT",
+          "title": "Israel says Iran assault will take time - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 04:11:11 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 16:08:07 GMT",
+          "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 03:19:15 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Pope warns against 'worship of power' in New Year homily - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 15:21:27 GMT",
+          "title": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 03:01:35 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 15:05:15 GMT",
+          "title": "At least five killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+          "pubDate": "Sat, 02 Jan 2027 02:31:31 GMT",
           "source": "Reuters"
         }
       ],
-      "ok": false,
-      "updatedAt": "2027-01-01T18:00:08.157Z"
+      "ok": true,
+      "updatedAt": "2027-01-02T05:52:31.716Z"
     },
     {
       "name": "WSJ",
@@ -274,7 +274,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T23:59:10.974Z"
+      "updatedAt": "2027-01-02T05:52:31.928Z"
     }
   ]
 }
